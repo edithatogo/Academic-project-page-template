@@ -8,7 +8,7 @@ Search existing issues and pull requests before starting, and discuss substantia
 
 ## Development and validation
 
-Edit [index.html](index.html) and the relevant assets, then preview the page in a browser using a suitable local static-file workflow. There is no package manifest or project-wide build/test command at the root. Record how you previewed the change and any browser limitations.
+Edit [index.html](index.html) and the relevant assets, then preview the page in a browser using a suitable local static-file workflow. There is no package manifest or project-wide build/test command at the root. The template-owned JavaScript entrypoint has a narrow ESLint check; bundled vendor code is excluded. Run `npx --yes --package eslint@10.17.0 eslint static/js/index.js`, or install pre-commit and run its configured hooks. Node 20.19+, 22.13+, or 24+ is required by this ESLint release. This source check does not replace a browser preview. Record how you previewed the change and any browser limitations.
 
 Check layout at narrow and wide widths, keyboard navigation, image descriptions, headings, links, and embedded media as applicable. Use a small representative paper example with shareable figures and fictional or authorized author details. Preserve compatibility with the template's documented use on a static site, and keep URLs and asset paths portable.
 
