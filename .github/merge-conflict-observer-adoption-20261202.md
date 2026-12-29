@@ -62,3 +62,42 @@ their authority.
 [CONTRIBUTING.md](https://github.com/edithatogo/Academic-project-page-template/blob/9f22cec3a68015571d150ae3cc5d3ba4300f2ad6/CONTRIBUTING.md)
 
 [.github/pull_request_template.md](https://github.com/edithatogo/Academic-project-page-template/blob/9f22cec3a68015571d150ae3cc5d3ba4300f2ad6/.github/pull_request_template.md)
+
+## Bounded subscription correction — 29 December 2026
+
+The December 2 source and qualification record above remains historical. The
+current default source is `21882b8089b83cf933808143b8b2e07a0ca911bf` (tree
+`44d2fd1ce5cdad880a0eba5c900b9f1b42576c35`). Its wildcard workflow subscription
+and `requested` activity are rejected by the received subscription auditor.
+No open pull request overlapped this correction at preparation.
+
+- **Must:** select the received controller
+  `47d11100b2be3174c9f00d2031e532e3171eb304` in both immutable pins, with
+  `cache-mode: none`, the unchanged read permissions, exclusion guard and
+  non-cancelling concurrency.
+- **Must:** use all-branch pushes, completion of the registered
+  `Privacy and secrets` workflow, the existing daily schedule and manual dispatch.
+  The event wakes a current-state observation; CI success grants no publication
+  or acceptance authority.
+- **Must:** remove legacy direct PR-target events from this primary caller.
+  No replacement PR-target caller or Actions-policy exception is installed;
+  direct PR-target coverage remains held for a separate owner policy decision.
+- **Should:** independently verify the resulting default tree, active caller and
+  original push/CI-completion artifacts after ordinary PR receiving.
+- **Won't:** change application assets, protections, privacy checks, model or
+  writer activation, or the central audit's fork-repository scope.
+
+The original bytes fail the existing subscription audit and the exact generated
+candidate passes. Native Git tree comparison proves that only this caller and
+this appended record change. The declared ESLint 10.17.0 command passes on Node
+24.24.0. Page/browser checks are not applicable to these unchanged assets;
+complete application assets were not materialized. Existing Privacy and secrets
+checks, advisory agent-panel review and fresh owner receiving remain pending.
+Configuration preparation does not establish event execution or estate service
+qualification. This bounded correction supports the Repository Standards
+F03/F06/F07 detection-first record without marking those tracks complete.
+
+- [x] Reconcile the actual source, policy and active upstream workflow identity.
+- [x] Prepare the bounded caller and retain source-contract failure/pass evidence.
+- [ ] Complete advisory review and actual candidate hosted checks.
+- [ ] Receive through the ordinary PR process and verify postmerge originals.
